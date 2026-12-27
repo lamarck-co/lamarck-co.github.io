@@ -430,3 +430,32 @@ h2{text-wrap:balance}
   .ev-stock{display:block;padding:22px 20px}
   .ev-stock img{width:84px;margin-bottom:10px}
 }
+
+/* ===== 2026-12-27 デザイン点検 ===== */
+/* 質問の右に開閉の印（押すと答えが出ることを見せる） */
+.faq summary{align-items:flex-start}
+.faq summary::after{content:"";flex:none;width:10px;height:10px;margin:6px 4px 0 auto;border:solid var(--green);border-width:0 2.5px 2.5px 0;transform:rotate(45deg);transition:transform .2s}
+.faq details[open] summary::after{transform:translateY(5px) rotate(225deg)}
+/* 5枚のカード：上3枚・下2枚で幅いっぱい */
+@media (min-width:861px){
+  .g5{grid-template-columns:repeat(6,minmax(0,1fr))}
+  .g5>*{grid-column:span 2}
+  .g5>:nth-child(n+4){grid-column:span 3}
+}
+/* 長い説明の表：スマホは項目名の下に説明 */
+@media (max-width:560px){
+  .table.long tr,.table.long th,.table.long td{display:block;width:auto}
+  .table.long th{background:none;border-bottom:0;padding:18px 0 0;font-size:16px;color:var(--green)}
+  .table.long td{padding:6px 0 18px;font-size:16px;line-height:1.8}
+}
+/* 資料請求で送る3つ */
+.req3{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:8px;font-size:14px;color:var(--sub)}
+.steps .req3 li{display:flex;gap:6px;background:none;border:0;border-radius:0;padding:0;counter-increment:none}
+.steps .req3 li::before{content:none}
+.req3 i{font-style:normal;font-weight:700;color:var(--green)}
+.box>.btn{margin-top:20px}
+@media (max-width:560px){.box>.btn{display:flex;width:100%}}
+.num p{font-size:15px}
+@media (max-width:560px){.idgap{display:none}}
+@media (max-width:860px){.ev-next p{text-align:left}}
+@media (max-width:560px){.box h3.ih{font-size:min(18px,4.5vw)}}
