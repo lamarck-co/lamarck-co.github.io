@@ -347,3 +347,18 @@ h2{text-wrap:balance}
 @media (max-width:640px){.cta-band h2,.sec .cta-band h2{font-size:min(26px,5.2vw)}}
 /* # 付きのリンクで飛んだとき、固定のヘッダーに隠れない（ヘッダー72px＋余白） */
 [id]{scroll-margin-top:calc(88px + env(safe-area-inset-top,0px))}
+
+/* 安心の仕組み：安全の取り組み（ts-） */
+.ts-list{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:56px}
+.ts-list li{border-top:1px solid var(--line);padding:26px 0 30px;min-width:0}
+.ts-list .no{display:block;font:700 15px/1 var(--fl);letter-spacing:.08em;color:var(--green);margin-bottom:12px}
+.ts-list h3{font-size:19px}
+.ts-list p{margin:10px 0 0;color:var(--ink);font-size:16px;line-height:1.9}
+.ts-ask{margin-top:28px;background:var(--mint);border-radius:18px;padding:30px 32px}
+.ts-ask h3{font-size:20px}
+.ts-ask ol{margin:16px 0 0;padding-left:1.5em;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 56px;font-size:16px;line-height:1.8}
+@media (max-width:860px){.ts-list,.ts-ask ol{grid-template-columns:1fr}.ts-ask{padding:26px 22px}}
+.ts-list h3,.ts-ask h3,.sec:has(+ .sec .ts-list) .box h3{text-wrap:balance}
+.ts-br{display:none}
+@media (max-width:560px){.ts-br{display:inline}.ts-ask h3{font-size:18px}}
+.ts-note{font-size:15px;line-height:1.8;color:var(--ink)}
