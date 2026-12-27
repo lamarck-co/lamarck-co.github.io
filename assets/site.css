@@ -362,3 +362,9 @@ h2{text-wrap:balance}
 .ts-br{display:none}
 @media (max-width:560px){.ts-br{display:inline}.ts-ask h3{font-size:18px}}
 .ts-note{font-size:15px;line-height:1.8;color:var(--ink)}
+/* 費用：実費の目安（pr-） */
+.pr-list{margin:14px 0 4px}
+.pr-list div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 24px;padding:12px 0;border-top:1px solid var(--line)}
+.pr-list div:last-child{border-bottom:1px solid var(--line)}
+.pr-list dt{font-size:16px;color:var(--ink)}
+.pr-list dd{margin:0;font-size:18px;font-weight:700;color:var(--ink);white-space:nowrap}
