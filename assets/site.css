@@ -467,3 +467,55 @@ h2{text-wrap:balance}
 .fs-list b{display:block;font-size:18px;line-height:1.6;color:var(--ink)}
 .fs-list p{margin:4px 0 0;font-size:16px;line-height:1.8;color:var(--ink)}
 @media(max-width:640px){.fs-list li{grid-template-columns:1fr;padding:18px 0}}
+
+/* ===== 2026-12-27 費用の作り直し（項目は左・金額は右端） ===== */
+.fee{margin-top:32px;background:var(--sheet);border:1px solid var(--line);border-radius:22px;padding:8px 36px 12px}
+.fee-main{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:4px 20px;padding:26px 0 24px}
+.fee-k{font-size:20px;font-weight:700;color:var(--green);background:var(--mint);border-radius:12px;padding:6px 18px}
+.fee-v{justify-self:end;font:700 clamp(68px,9vw,108px)/1 var(--fl);letter-spacing:-.03em;color:var(--green);white-space:nowrap}
+.fee i,.cp-c i{font-style:normal;font-family:var(--fh);font-size:.5em;letter-spacing:0;margin-left:.06em}
+.fee-main p{grid-column:1/-1;margin:8px 0 0;font-size:16px;color:var(--ink)}
+.fee dl,.cp-c dl{margin:0}
+.fee-l>div,.fee-s>div{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:0 18px}
+.fee-l>div{border-top:1px solid var(--line);padding:20px 0}
+.fee-l dt{font-size:20px;font-weight:700;color:var(--ink);line-height:1.5}
+.fee-l dt small,.fee-s dt small{display:block;font-size:14px;font-weight:400;color:var(--sub);line-height:1.6}
+.fee-l dd{margin:0;text-align:right;white-space:nowrap;font:700 clamp(38px,4.6vw,56px)/1 var(--fl);letter-spacing:-.02em;color:var(--green)}
+.fee-n{margin:0;border-top:1px solid var(--line);padding:18px 0;font-size:15px;color:var(--ink)}
+.fee-n b,.fee-now b{display:block}
+.fee-s>div{border-top:1px solid var(--line);padding:12px 0}
+.fee-s dt{font-size:16px;color:var(--ink);line-height:1.5}
+.fee-s dd{margin:0;text-align:right;white-space:nowrap;font-size:20px;font-weight:700;color:var(--ink)}
+.more-d{border-top:1px solid var(--line)}
+.more-d summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:12px;min-height:52px;font-weight:700;font-size:15.5px;color:var(--green)}
+.more-d summary::-webkit-details-marker{display:none}
+.more-d summary::after{content:"";flex:none;width:9px;height:9px;margin:-4px 5px 0 auto;border:solid var(--green);border-width:0 2.5px 2.5px 0;transform:rotate(45deg);transition:transform .2s}
+.more-d[open] summary::after{transform:translateY(4px) rotate(225deg)}
+.more-d>div{padding:0 0 18px}
+.more-d p{margin:12px 0 0;font-size:15px;color:var(--ink)}
+.cp-c .more-d ul{margin:0}
+.fee.ref{margin-top:32px;padding-block:0}.fee.ref .fee-l>div{border-top:0}
+.fee.ref .fee-l dd{font-size:clamp(26px,3.4vw,40px)}
+.fee-now{margin:20px 0 0;background:var(--mint);border-radius:16px;padding:18px 24px;color:var(--ink);font-size:15.5px}
+.cp .kick{margin-bottom:10px}
+.cp-c{border-width:2px;padding:28px 30px 8px;display:flex;flex-direction:column}.cp-c .cp-who{align-self:flex-start}.cp-c>.more-d{margin-top:auto}
+.more-d summary small{display:block;font-size:14px;font-weight:400;color:var(--sub);line-height:1.6}.more-d summary{padding:8px 0}
+.cp-who{display:inline-block;background:var(--mint);color:var(--green);font-weight:700;font-size:15px;line-height:1.5;border-radius:999px;padding:5px 16px}
+.cp-t{margin-top:12px;font-size:28px;line-height:1.4}
+.cut{display:flex;align-items:flex-end;justify-content:space-between;gap:10px;margin-top:14px}
+.cut-k{font-size:18px;font-weight:700;padding-bottom:6px;white-space:nowrap}
+.cut-k em{display:block;font-style:normal;color:var(--copper);font-size:20px}
+.cut-v{text-align:right;white-space:nowrap}
+.cut-v s{display:block;font-size:20px;color:var(--sub);text-decoration-color:var(--copper);text-decoration-thickness:2px}
+.cut-v b{font:700 clamp(52px,5.4vw,72px)/1.1 var(--fl);letter-spacing:-.03em;color:var(--green)}
+.cp-c p.cut-n{font-size:15px;margin:14px 0 18px}.cut-n b{display:block;font-size:17px}
+.eg{margin:18px 0;background:var(--bg);border-radius:14px;padding:14px 18px 6px}
+.eg-t{font-weight:700;font-size:15px;color:var(--green)}
+.eg .fee-s>div:first-child{border-top:0}
+.eg .on dd{color:var(--green);font-size:26px}
+@media (max-width:640px){
+  .fee{padding:4px 20px 8px}.fee-main{padding:22px 0 20px}.fee-v{font-size:min(76px,19.5vw)}.fee-k{font-size:18px;padding:5px 14px}
+  .fee-l dt{font-size:18px}.fee-l dd{font-size:min(42px,10.8vw)}.fee.ref .fee-l dd{font-size:min(28px,7vw)}
+  .cp-c{padding:22px 20px 4px}.cp-t{font-size:25px}.cut-v b{font-size:min(56px,14vw)}
+  .more-d .fee-s dd{font-size:17px}.fee-now{padding:16px 20px}
+}
