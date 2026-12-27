@@ -459,3 +459,11 @@ h2{text-wrap:balance}
 @media (max-width:560px){.idgap{display:none}}
 @media (max-width:860px){.ev-next p{text-align:left}}
 @media (max-width:560px){.box h3.ih{font-size:min(18px,4.5vw)}}
+
+/* 導入の流れ：入れる順番の目安 */
+.fs-list{list-style:none;margin:36px 0 0;padding:0;border-bottom:1px solid var(--line)}
+.fs-list li{display:grid;grid-template-columns:9em minmax(0,1fr);gap:4px 28px;padding:20px 0;border-top:1px solid var(--line)}
+.fs-w{font-size:17px;font-weight:700;line-height:1.6;color:var(--green)}
+.fs-list b{display:block;font-size:18px;line-height:1.6;color:var(--ink)}
+.fs-list p{margin:4px 0 0;font-size:16px;line-height:1.8;color:var(--ink)}
+@media(max-width:640px){.fs-list li{grid-template-columns:1fr;padding:18px 0}}
