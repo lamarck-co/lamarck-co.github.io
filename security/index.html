@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>セキュリティへの取り組みと最新情報｜ラマルク株式会社</title>
 <meta name="description" content="ラマルク株式会社と荻窪ツイン動物病院が毎日行っている情報セキュリティの取り組みと、世界と日本の公的機関が公開した最新のセキュリティ情報（毎朝自動更新）。">
-<meta name="theme-color" content="#F6F8F4">
+<meta name="theme-color" content="#F5F6F3">
 <meta property="og:type" content="website">
 <meta property="og:title" content="セキュリティへの取り組みと最新情報｜ラマルク株式会社">
 <meta property="og:description" content="院内で毎日動いている守り方と、世界と日本の最新セキュリティ情報。毎朝自動更新。">
@@ -21,10 +21,11 @@
 <link rel="alternate" type="application/rss+xml" title="ラマルク セキュリティ情報" href="feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&family=IBM+Plex+Mono:wght@400;500&family=Zen+Kaku+Gothic+New:wght@500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+JP:wght@400;500;700&family=IBM+Plex+Sans:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../assets/site.css?v=099d0152"><script src="../assets/site.js?v=099d0152" defer></script>
 <style>
-:root{--paper:#F6F8F4;--sheet:#FFFFFF;--ink:#213C35;--muted:#586B64;--green:#14583D;--green-deep:#0F4630;--copper:#AC7148;--orange:#E99A12;--rule:#D7DED9;
---display:"Zen Kaku Gothic New","Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;--body:"BIZ UDPGothic","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans JP",sans-serif;--mono:"IBM Plex Mono",ui-monospace,"SF Mono",Menlo,Consolas,monospace;color-scheme:light}
+:root{--paper:#F5F6F3;--sheet:#FFFFFF;--ink:#13201A;--muted:#5B6862;--green:#14583D;--green-deep:#0F4630;--copper:#AC7148;--orange:#E99A12;--rule:#D7DED9;
+--display:"IBM Plex Sans JP","Hiragino Sans",sans-serif;--body:"IBM Plex Sans JP","Hiragino Sans",sans-serif;--mono:"IBM Plex Mono",ui-monospace,"SF Mono",Menlo,Consolas,monospace;color-scheme:light}
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:1.0625rem;line-height:1.9;padding-inline:clamp(16px,4vw,48px)}
@@ -34,11 +35,6 @@ a:hover{text-decoration-thickness:2px}
 :focus-visible{outline:2px solid var(--orange);outline-offset:3px;border-radius:2px}
 h1,h2,h3{font-family:var(--display);font-feature-settings:"palt";text-wrap:balance;margin:0}
 .wrap{max-width:1080px;margin-inline:auto}
-.site-head{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:20px}
-.brand{display:block;line-height:0}.brand img{height:42px;width:auto}
-.head-links{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
-.head-link{font-family:var(--display);font-weight:500;font-size:.9375rem;line-height:1;color:var(--ink);text-decoration:none;padding:.7em 1.1em;border:1px solid var(--rule);border-radius:999px;background:var(--sheet)}
-.head-link:hover{border-color:var(--green);color:var(--green)}
 .hero{padding-block:clamp(36px,6vw,72px) clamp(28px,5vw,56px)}
 h1{font-size:clamp(1.875rem,1.2rem + 2.6vw,2.75rem);line-height:1.35;letter-spacing:.02em;font-weight:700;color:var(--green)}
 .lead{max-width:36em;margin:1.2em 0 0}
@@ -97,27 +93,37 @@ h2{font-size:clamp(1.5rem,1.15rem + 1.2vw,1.875rem);line-height:1.45;font-weight
 .button:hover{background:var(--green-deep)}
 .hidden{display:none}
 .orig{font-size:.8125rem;color:var(--muted);font-family:var(--mono);overflow-wrap:anywhere}
-.site-foot{display:flex;flex-wrap:wrap;align-items:center;gap:6px 20px;padding-block:28px 44px;border-top:1px solid var(--rule);color:var(--muted);font-size:.875rem;line-height:1.6}
-.site-foot p{margin:0}.foot-mark{width:22px;height:auto}
 @media (min-width:640px){.measures{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (min-width:640px){.tiles{grid-template-columns:repeat(4,minmax(0,1fr))}}
 /* 見出しの下に本文が続く形（左右に並べない・院長 2026-10-22） */
 @media (max-width:639px){.topics thead{display:none}.topics,.topics tbody,.topics tr{display:block;width:100%}.topics tr{border-bottom:1px solid var(--rule);padding:8px 12px}.topics td{display:inline-block;border:0;padding:0 8px 0 0;vertical-align:middle}.topics td.t-topic{display:block;padding:0 0 6px}.topics td.t-dash{display:none}.topics td[data-label]::before{content:attr(data-label);color:var(--muted);font-family:var(--body);margin-right:.3em}.row summary{grid-template-columns:4.6em minmax(0,1fr)}.r-tags{grid-column:2;justify-content:flex-start}.r-body{padding-left:2px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 @media (max-width:480px){h1{font-size:min(1.875rem,6.2vw)}}
+/* 2026-12-27 ほかのページとそろえる（上のメニュー・下の案内・字・色は HP 本体の部品＝lamarck-news.py の shell() が毎朝取り込む） */
+body{padding-inline:0;font-size:16px}
+main.wrap{width:auto;max-width:1180px;padding-inline:24px}
+.hero{padding-top:120px}
+h1{color:var(--ink)}
+.top .brand,.foot .brand{display:flex;line-height:1}.top .brand img,.foot .brand img{width:28px;height:28px}
+@media (max-width:640px){.sub{font-size:.875rem}}
+p.more::after{content:none}
+@media (max-width:640px){.lead{text-wrap:balance}}
+.topics thead th{white-space:nowrap}
+@media (max-width:480px){.cert{padding:18px 16px;font-size:15px}}
 </style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-25HPJWNXWL"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());gtag("config","G-25HPJWNXWL");</script>
 <style id="jp-wrap">body{word-break:keep-all;overflow-wrap:anywhere}jp-w{display:inline}</style></head>
 <body>
-<header class="wrap site-head">
-  <a class="brand" href="../"><img src="../img/lamarck-lockup.png" alt="ラマルク株式会社"></a>
-  <nav class="head-links" aria-label="ページ内"><a class="head-link" href="#impact"><jp-w>当社へ<wbr>の<wbr>影響</jp-w></a><a class="head-link" href="#news">最新情報</a><a class="head-link" href="../#contact">お問い合わせ</a></nav>
+<header class="top solid" id="top">
+  <a class="brand" href="../index.html"><img src="../assets/img/lamarck-mark.png" alt="" width="28" height="28">LAMARCK</a>
+  <nav class="menu" aria-label="サイト内"><a href="../system.html"><jp-w>し<wbr>くみ</jp-w></a><a href="../evolve.html">進化</a><a href="../effect.html"><jp-w>導入の<wbr>効果</jp-w></a><a href="../price.html"><jp-w>導入と<wbr>費用</jp-w></a><a href="../company.html">会社</a></nav>
+  <a class="cta" href="../request.html"><jp-w>資料を<wbr>受け<wbr>取る</jp-w></a>
 </header>
 <main class="wrap">
   <section class="hero" aria-labelledby="hero-title">
     <h1 id="hero-title"><span style="white-space:nowrap">セキュリティへの</span><span style="white-space:nowrap">取り組みと、</span><br><jp-w>世界と<wbr>日本の<wbr>最新情報</jp-w></h1>
     <p class="lead"><jp-w>ラマルクの<wbr>仕組みは、<wbr>代表が<wbr>院長を<wbr>務め<wbr>る<wbr>導入病院で<wbr>毎日使わ<wbr>れ<wbr>て<wbr>い<wbr>ます。<wbr>こ<wbr>こ<wbr>に<wbr>書い<wbr>た<wbr>守り<wbr>方は、<wbr>ど<wbr>れ<wbr>も<wbr>実際に<wbr>動い<wbr>て<wbr>い<wbr>る<wbr>も<wbr>の<wbr>です。</jp-w></p>
-    <p class="stamp"><jp-w>最終更新 2026-12-27 07:50<wbr>（毎朝 自動更新）</jp-w></p>
+    <p class="stamp"><jp-w>最終更新 2026-12-27 16:11<wbr>（毎朝 自動更新）</jp-w></p>
   </section>
 
   <section class="section" id="impact" aria-labelledby="impact-title">
@@ -145,15 +151,27 @@ h2{font-size:clamp(1.5rem,1.15rem + 1.2vw,1.875rem);line-height:1.45;font-weight
   </section>
   <section class="section" id="certifications" aria-labelledby="cert-title"><h2 id="cert-title"><jp-w>認証・<wbr>第三者評価</jp-w></h2><div class="cert prose"><p style="margin:0"><jp-w>情報セキュリティマネジメントシステム<wbr>（ISMS・<wbr>ISO/IEC 27001）<wbr>の<wbr>取得に<wbr>向けて、<wbr>準備を<wbr>進め<wbr>て<wbr>い<wbr>ます。</jp-w></p></div></section>
 </main>
-<footer class="wrap site-foot">
-  <img class="foot-mark" src="../img/lamarck-mark.png" alt="">
-  <p>© 2026 ラマルク株式会社</p>
-  <p><a href="../"><jp-w>会社案内へ<wbr>戻る</jp-w></a></p>
+<footer class="foot">
+  <div class="wrap">
+    <div><a class="brand" href="../index.html"><img src="../assets/img/lamarck-mark.png" alt="" width="28" height="28">LAMARCK</a>
+      <p><jp-w>動物病院・<wbr>クリニックの<wbr>た<wbr>め<wbr>の<wbr>オールインワン業務システム。</jp-w><br>ラマルク株式会社<br>東京都杉並区上荻一丁目23番18号</p></div>
+    <div><h4>Product</h4><ul><li><a href="../system.html"><jp-w>し<wbr>く<wbr>み<wbr>と<wbr>画面</jp-w></a></li><li><a href="../evolve.html"><jp-w>進化す<wbr>る<wbr>ソフト</jp-w></a></li><li><a href="../effect.html"><jp-w>導入の<wbr>効果</jp-w></a></li><li><a href="../price.html"><jp-w>導入と<wbr>費用</jp-w></a></li><li><a href="../trust.html"><jp-w>安心の<wbr>仕組み</jp-w></a></li><li><a href="../flow.html"><jp-w>導入の<wbr>流れ</jp-w></a></li></ul></div>
+    <div><h4>Company</h4><ul><li><a href="../vision.html"><jp-w>理念と<wbr>未来像</jp-w></a></li><li><a href="../company.html">会社概要</a></li><li><a href="../insights.html"><jp-w>業界の<wbr>動き</jp-w></a></li><li><a href="./">セキュリティ情報</a></li></ul></div>
+    <div><h4>Support</h4><ul><li><a href="../faq.html"><jp-w>よ<wbr>く<wbr>あ<wbr>る<wbr>質問</jp-w></a></li><li><a href="../request.html">資料請求</a></li><li><a href="../connect.html">LINE・X</a></li><li><a href="../members.html"><jp-w>導入医院の<wbr>方へ</jp-w></a></li><li><a href="../privacy.html">プライバシーポリシー</a></li></ul></div>
+  </div>
+  <div class="copy wrap">© 2026 ラマルク株式会社</div>
 </footer>
+<div class="dock"><button type="button" class="up" aria-label="ページの先頭へ戻る">↑</button><button type="button" class="menu-btn" aria-expanded="false" aria-controls="sheet">☰ メニュー</button></div>
+<div class="sheet" id="sheet" hidden><nav aria-label="ページの一覧"><div class="sheet-h"><b><wbr><jp-w>見た<wbr>い<wbr>ページ</jp-w><wbr></b><button type="button" class="sheet-x" aria-label="閉じる">×</button></div>
+  <div class="sheet-g">知る</div><a href="../system.html"><jp-w>し<wbr>く<wbr>み<wbr>と<wbr>画面</jp-w></a><a href="../evolve.html"><jp-w>進化す<wbr>る<wbr>ソフト</jp-w></a><a href="../effect.html"><jp-w>導入の<wbr>効果</jp-w></a><a href="../check.html"><jp-w>困り<wbr>ご<wbr>と<wbr>チェック</jp-w></a>
+  <div class="sheet-g"><jp-w>導入を<wbr>考える</jp-w></div><a href="../price.html"><jp-w>導入と<wbr>費用</jp-w></a><a href="../flow.html"><jp-w>導入の<wbr>流れ</jp-w></a><a href="../trust.html"><jp-w>安心の<wbr>仕組み</jp-w></a><a href="../faq.html"><jp-w>よ<wbr>く<wbr>あ<wbr>る<wbr>質問</jp-w></a>
+  <div class="sheet-g">会社</div><a href="../vision.html"><jp-w>理念と<wbr>未来像</jp-w></a><a href="../company.html">会社概要</a><a class="req" href="../request.html"><jp-w>資料を<wbr>受け<wbr>取る</jp-w></a>
+</nav></div>
+
 <script>
 (function(){
   var list=document.getElementById('news-list'),items=[].slice.call(list.querySelectorAll('.row')),btn=document.getElementById('more-btn');
-  var PAGE=30,shown=PAGE,filter='all';
+  var PAGE=window.innerWidth<641?10:30,shown=PAGE,filter='all';
   function ok(it){if(filter==='all')return true;if(filter.indexOf('topic:')===0)return it.getAttribute('data-topic')===filter.slice(6);if(filter==='rel')return it.getAttribute('data-rel')==='yes';return it.getAttribute('data-cat')===filter;}
   function apply(){var n=0;items.forEach(function(it){if(ok(it)){n++;it.classList.toggle('hidden',n>shown);}else{it.classList.add('hidden');}});btn.classList.toggle('hidden',n<=shown);}
   function setFilter(f){filter=f;shown=PAGE;document.querySelectorAll('.chip').forEach(function(x){x.setAttribute('aria-pressed',x.getAttribute('data-filter')===f?'true':'false')});apply();}
