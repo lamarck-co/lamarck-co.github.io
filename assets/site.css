@@ -214,8 +214,8 @@ h1 .c,h2 .c{color:var(--copper);font-family:var(--fl)}
 .phone-f img{display:block;width:100%;height:100%;object-fit:cover;object-position:top;border-radius:26px;background:#fff}
 
 /* 導入の流れ（横の線でつなぐ） */
-.timeline{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;position:relative}
-.timeline::before{content:"";position:absolute;left:10%;right:10%;top:22px;height:2px;background:linear-gradient(90deg,var(--green),var(--copper))}
+.timeline{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;position:relative}
+.timeline::before{content:"";position:absolute;left:12.5%;right:12.5%;top:22px;height:2px;background:linear-gradient(90deg,var(--green),var(--copper))}
 .timeline li{position:relative;text-align:center}
 .timeline li i{display:grid;place-items:center;width:46px;height:46px;margin:0 auto;border-radius:50%;background:var(--sheet);border:2px solid var(--green);font:700 14px/1 var(--fl);font-style:normal;color:var(--green);position:relative}
 .timeline li b{display:block;margin-top:14px;font-size:15px}
